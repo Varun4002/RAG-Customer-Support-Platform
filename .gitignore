@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Generated vector index (rebuilt on first start from NovaCart.txt)
+index.json
+
+# Local config / secrets
+.env

@@ -1,0 +1,1 @@
+"""NovaCart RAG support bot package."""
